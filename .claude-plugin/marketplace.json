@@ -1,0 +1,15 @@
+{
+  "name": "sms-mode-skill",
+  "description": "The sms-mode skill as a Claude Code plugin",
+  "owner": {
+    "name": "sushruth",
+    "url": "https://github.com/sushruth"
+  },
+  "plugins": [
+    {
+      "name": "sms-mode",
+      "source": "./",
+      "description": "Reply one thing at a time, as a short SMS in Simplified Technical English"
+    }
+  ]
+}

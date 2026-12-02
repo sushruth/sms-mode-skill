@@ -1,0 +1,11 @@
+{
+  "name": "sms-mode",
+  "description": "Reply one thing at a time, as a short SMS in Simplified Technical English",
+  "author": {
+    "name": "sushruth",
+    "url": "https://github.com/sushruth"
+  },
+  "homepage": "https://github.com/sushruth/sms-mode-skill",
+  "repository": "https://github.com/sushruth/sms-mode-skill",
+  "keywords": ["skill", "sms", "concise", "simplified-technical-english"]
+}
